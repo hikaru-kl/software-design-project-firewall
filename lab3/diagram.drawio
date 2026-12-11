@@ -1,6 +1,6 @@
-<mxfile host="Electron" agent="Claude" pages="3">
+<mxfile host="app.diagrams.net" agent="Claude" pages="3">
   <diagram id="ptaf" name="1 — PT Application Firewall">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1600" pageHeight="800" math="0" shadow="0">
+    <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1600" pageHeight="800" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -40,9 +40,6 @@
         <mxCell id="a8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;align=center;spacingLeft=8;spacingRight=8;" value="Передавать события&lt;br&gt;безопасности" vertex="1">
           <mxGeometry height="64" width="230" x="1060" y="488" as="geometry" />
         </mxCell>
-        <mxCell id="note" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=8;spacingRight=8;" value="Проверка файлов и виртуальный патчинг могут зависеть от модулей и конфигурации продукта." vertex="1">
-          <mxGeometry height="44" width="970" x="320" y="622" as="geometry" />
-        </mxCell>
         <mxCell id="e1" edge="1" parent="1" source="web" style="rounded=0;html=1;strokeWidth=1.2;endArrow=none;exitX=1;exitY=0.4;exitDx=0;exitDy=0;" target="a1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -80,17 +77,11 @@
         <mxCell id="ex6" edge="1" parent="1" source="a6" style="rounded=0;html=1;strokeWidth=1.2;endArrow=open;endFill=0;endSize=8;fontSize=11;labelBackgroundColor=#ffffff;dashed=1;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="a1" value="&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="n1" edge="1" parent="1" source="note" style="rounded=0;html=1;strokeWidth=1.2;dashed=1;dashPattern=2 3;endArrow=none;strokeColor=#8a7a2e;strokeWidth=1;exitX=0.1186;exitY=0;exitDx=0;exitDy=0;" target="a6">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="n2" edge="1" parent="1" source="note" style="rounded=0;html=1;strokeWidth=1.2;dashed=1;dashPattern=2 3;endArrow=none;strokeColor=#8a7a2e;strokeWidth=1;exitX=0.379;exitY=-0.005;exitDx=0;exitDy=0;exitPerimeter=0;" target="a7">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
   <diagram id="ug" name="2 — UserGate WAF">
-    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1600" pageHeight="800" math="0" shadow="0">
+    <mxGraphModel dx="1534" dy="826" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="800" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -187,7 +178,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="own" name="3 — Собственная система">
-    <mxGraphModel dx="919" dy="640" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1250" math="0" shadow="0">
+    <mxGraphModel dx="2290" dy="1233" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1250" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -230,9 +221,6 @@
         <mxCell id="t6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#333333;fontSize=12;align=center;spacingLeft=8;spacingRight=8;" value="Записывать результат&lt;br&gt;в журнал" vertex="1">
           <mxGeometry height="64" width="230" x="1060" y="970" as="geometry" />
         </mxCell>
-        <mxCell id="note" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;align=left;spacingLeft=8;spacingRight=8;" value="Условия: правило не найдено → действие по умолчанию; ALLOW → разрешить; DROP → заблокировать. Изменение/удаление правила — дополнительные сценарии." vertex="1">
-          <mxGeometry height="44" width="970" x="320" y="1082" as="geometry" />
-        </mxCell>
         <mxCell id="g2" edge="1" parent="1" source="analyst" style="rounded=0;html=1;strokeWidth=1.2;endArrow=block;endFill=0;endSize=12;strokeWidth=1.5;" target="staff">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -263,9 +251,6 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="oi6" edge="1" parent="1" source="t1" style="rounded=0;html=1;strokeWidth=1.2;dashed=1;endArrow=open;endFill=0;endSize=8;fontSize=11;labelBackgroundColor=#ffffff;" target="t6" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="n1" edge="1" parent="1" source="note" style="rounded=0;html=1;strokeWidth=1.2;dashed=1;dashPattern=2 3;endArrow=none;strokeColor=#8a7a2e;strokeWidth=1;exitX=0.47;exitY=-0.006;exitDx=0;exitDy=0;exitPerimeter=0;" target="t1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="8OabJaAKsc_9WvtVRIHl-3" edge="1" parent="1" source="siem" style="rounded=0;html=1;strokeWidth=1.2;endArrow=none;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="j1">
